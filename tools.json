@@ -1,0 +1,7 @@
+[
+  {"name": "NotebookLM", "category": "study", "free": "free tier", "use_case": "NCERT chapter questions and audio revision"},
+  {"name": "Anki", "category": "recall", "free": "desktop and Android", "use_case": "Active recall decks"},
+  {"name": "GitHub", "category": "coding", "free": "free plus student pack", "use_case": "Host projects, learn in public"},
+  {"name": "Google Colab", "category": "coding", "free": "free tier", "use_case": "Python and AI experiments"},
+  {"name": "Hugging Face", "category": "ai", "free": "free tier", "use_case": "Open models and datasets"}
+]
