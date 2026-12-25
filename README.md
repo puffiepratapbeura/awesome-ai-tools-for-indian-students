@@ -12,6 +12,7 @@ Other lists collect tools for everyone. **Our advantage: every tool here answers
 | Perplexity | Free tier | Source-backed doubt checks. Always verify with NCERT |
 | Khan Academy | Free | Concept basics before advanced practice |
 | YouTube | Free | One trusted teacher per subject, not 20 random ones |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1 | Doubt solving and study chat; API https://sebaioffical.lovable.app/api/sebaiapi; tools and reasoning supported; all models trained by Seb AI Inc. |
 
 ## Notes, flashcards and recall
 
